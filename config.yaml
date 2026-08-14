@@ -1,0 +1,10 @@
+namespace: androgoat
+working_dir: ./
+commit: e59607b9de3ef4c13d292705fg3da1ff0c67eb38
+language: EN
+output:
+  file_path: /fluid-attacks-results.csv
+  format: CSV
+apk:
+  include:
+    - glob(**/**.apk)
